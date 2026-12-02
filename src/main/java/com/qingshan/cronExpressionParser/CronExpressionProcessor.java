@@ -6,6 +6,9 @@ import com.qingshan.cronExpressionParser.models.ValueRange;
 
 import java.util.List;
 
+/**
+Add Comments.
+*/
 public class CronExpressionProcessor {
 
     private static final ValueRange SEC_MINUTE_RANGE = new ValueRange(0, 59);
